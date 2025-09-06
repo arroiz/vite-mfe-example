@@ -4,6 +4,7 @@
 node_modules
 .pnp
 .pnp.js
+.__mf__temp
 
 # Local env files
 .env
